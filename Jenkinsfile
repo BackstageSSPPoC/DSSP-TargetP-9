@@ -8,8 +8,8 @@ pipeline {
         IMAGE_TAG = "${DOCKER_IMAGE}:${DOCKER_TAG}"
         GITOPS_REPO = "https://github.com/BackstageSSPPoC/k8s-manifests.git"
         APP_PORTS = "5000"
-        DEPLOY_ENV = "prod"       
-        DEPLOY_NAMESPACE = "prod"
+        DEPLOY_ENV = "qa"       
+        DEPLOY_NAMESPACE = "qa"
     }
 
     stages {
