@@ -1,0 +1,39 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+
+metadata:
+  name: DSSP-TargetP-9
+  description: Service DSSP-TargetP-9
+
+  annotations:
+    github.com/project-slug: BackstageSSPPoC/DSSP-TargetP-9
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name: Backstage_SSP_PoC/DSSP-TargetP-9/main
+    argocd/app-name: dssp-targetp-9-qa
+    backstage.io/kubernetes-id: DSSP-TargetP-9
+    sonarqube.org/project-key: dssp-targetp-9
+
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
+
+# apiVersion: backstage.io/v1alpha1
+# kind: Component
+
+# metadata:
+#   name: DSSP-TargetP-9
+#   description: Service DSSP-TargetP-9
+
+#   annotations:
+#     github.com/project-slug: BackstageSSPPoC/DSSP-TargetP-9
+#     backstage.io/techdocs-ref: dir:.
+#     jenkins.io/job-full-name: Backstage_SSP_PoC/DSSP-TargetP-9/main
+#     argocd/app-name: dssp-targetp-9
+#     backstage.io/kubernetes-id: DSSP-TargetP-9
+#     sonarqube.org/project-key: dssp-targetp-9
+
+# spec:
+#   type: service
+#   owner: development
+#   lifecycle: experimental
